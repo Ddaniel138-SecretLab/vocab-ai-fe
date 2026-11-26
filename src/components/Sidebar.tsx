@@ -25,7 +25,6 @@ import LogoutRounded from "@mui/icons-material/LogoutRounded";
 import ChevronLeftRounded from "@mui/icons-material/ChevronLeftRounded";
 import ChevronRightRounded from "@mui/icons-material/ChevronRightRounded";
 import CloseRounded from "@mui/icons-material/CloseRounded";
-import AutoAwesomeRounded from "@mui/icons-material/AutoAwesomeRounded";
 import { useAuth } from "@/contexts/AuthContext";
 import { errorMessage } from "@/lib/api-client";
 export const SIDEBAR_WIDTH = 248;
@@ -121,7 +120,7 @@ export default function Sidebar({
             borderRadius: 2.5,
           }}
         >
-          <AutoAwesomeRounded fontSize="small" />
+          <img src="/favicon.svg" alt="Logo" style={{ width: 24, height: 24 }} />
         </Avatar>
         {!mini && (
           <Typography sx={{ fontWeight: 700, letterSpacing: -0.7, flex: 1 }}>

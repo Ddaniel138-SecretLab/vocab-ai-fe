@@ -17,7 +17,7 @@ export default function App({ Component, pageProps }: AppProps) {
           content="Quên đi cách học vẹt nhàm chán. Vocab AI tự động sinh ví dụ, ngữ cảnh và bài tập thực hành dựa trên sở thích cá nhân của riêng bạn."
         />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.ico" />
+        <link rel="icon" href="/favicon.svg" />
 
         <meta property="og:type" content="website" />
         <meta

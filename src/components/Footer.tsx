@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import React from 'react';
 import { Box, Container, Typography } from '@mui/material';
 import { AutoAwesome as SparklesIcon } from '@mui/icons-material';
@@ -10,7 +11,7 @@ export const Footer: React.FC = () => {
                 {/* Logo trong Footer */}
                 <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
                     <Box sx={{ p: 0.8, bgcolor: 'primary.main', borderRadius: 1.5, color: 'white', display: 'flex' }}>
-                        <SparklesIcon fontSize="small" />
+                        <img src="/favicon.svg" alt="Logo" style={{ width: 24, height: 24 }} />
                     </Box>
                     <Typography 
                         variant="h6" 

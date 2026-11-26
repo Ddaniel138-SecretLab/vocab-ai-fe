@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 // src/components/Navbar.tsx
 import React, { useState } from 'react';
 import { AppBar, Toolbar, Box, Typography, Button, Container, IconButton, Drawer, List, ListItem, ListItemButton, ListItemText, alpha, useTheme } from '@mui/material';
@@ -51,7 +52,7 @@ export const Navbar: React.FC = () => {
                     {/* Logo */}
                     <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, cursor: 'pointer' }} onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
                         <Box sx={{ p: 0.8, bgcolor: 'primary.main', borderRadius: 1.5, color: 'white', display: 'flex' }}>
-                            <SparklesIcon fontSize="small" />
+                            <img src="/favicon.svg" alt="Logo" style={{ width: 24, height: 24 }} />
                         </Box>
                         <Typography variant="h6" sx={{ fontWeight: 800, letterSpacing: '-0.5px' }}>
                             VOCAB AI

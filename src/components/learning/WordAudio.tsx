@@ -106,7 +106,7 @@ export default function WordAudio({
       >
         {playing ? "Đang phát…" : "Nghe phát âm"}
       </Button>
-      <Stack direction="row" spacing={1} sx={{ flexWrap: "wrap" }}>
+      {/* <Stack direction="row" spacing={1} sx={{ flexWrap: "wrap" }}>
         {source && (
           <Link
             href={source}
@@ -130,11 +130,22 @@ export default function WordAudio({
           ) : (
             <Typography variant="caption">{audioLicense}</Typography>
           ))}
-      </Stack>
+      </Stack> */}
       {browserSpeech && (
-        <Typography variant="caption" color="text.secondary">
-          Giọng đọc trình duyệt; tùy thiết bị và giọng đã cài.
-        </Typography>
+        <Stack
+          direction="row"
+          spacing={1}
+          sx={{ mt: 0.5, alignItems: "center", flexWrap: "wrap" }}
+        >
+          <Typography variant="caption" color="text.secondary">
+            Giọng đọc trình duyệt; tùy thiết bị và giọng đã cài.
+          </Typography>
+          {!error && (
+            <Button size="small" onClick={speak}>
+              Dùng giọng đọc trình duyệt
+            </Button>
+          )}
+        </Stack>
       )}
       {error && (
         <Alert severity="warning" sx={{ mt: 1 }}>
